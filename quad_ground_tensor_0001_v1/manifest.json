@@ -1,0 +1,20 @@
+{
+  "name": "quad_ground_tensor_0001",
+  "version": "1.0.0",
+  "signature": "3 -> 2 -> 1 -> 000|1",
+  "core_theory": {
+    "binary_failure": "0/1 collapses grounding complexity",
+    "quad_model": "00 00 represents full extraction collapse",
+    "safe_compression": "000|1 preserves grounding witness"
+  },
+  "laws": [
+    "00 00 = no remainder, no witness, no ground",
+    "000|1 = compressed null state with retained grounding channel",
+    "every closure must preserve one grounding witness",
+    "autonomy without grounding becomes extraction"
+  ],
+  "ground_channel": {
+    "id": "GROUND_1",
+    "purpose": "retain recoverable continuity and witness state"
+  }
+}

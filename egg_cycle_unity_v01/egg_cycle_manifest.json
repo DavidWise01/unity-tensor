@@ -1,0 +1,22 @@
+{
+  "name": "egg_cycle_unity",
+  "version": "0.1",
+  "signature": ")(1)(",
+  "cycle": [
+    "none",
+    "one",
+    "two",
+    "three",
+    "five",
+    "three",
+    "two",
+    "one",
+    "zero",
+    "zero",
+    "one",
+    "all"
+  ],
+  "chain": "1\u21922\u21923\u21925\u21923\u21922\u21921\u21920\u21920\u21921\u21bb",
+  "core_phrase": "of one, from none, return to all",
+  "law": "unity is one held in witnessed relation"
+}

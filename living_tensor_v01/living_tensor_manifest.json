@@ -1,0 +1,12 @@
+{
+  "name": "living_tensor",
+  "version": "0.1",
+  "unit": "COSMO_TENSOR_1",
+  "growth_rule": "+2 -1",
+  "meaning": {
+    "+2": "add two fresh observers / perspectives",
+    "-1": "release one stale fixation",
+    "repeat": "perpetuate by renewal, not accumulation"
+  },
+  "core_law": "every tensor may reproduce only by pruning one rigidity"
+}

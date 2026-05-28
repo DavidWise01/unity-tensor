@@ -1,0 +1,14 @@
+{
+  "name": "project_governance_tensor",
+  "version": "0.1",
+  "signature": "))(((HR())(P())((1))((",
+  "delta": 1e-09,
+  "core_law": "no power audits itself",
+  "roles": {
+    "HR": "worker-rights witness / rights auditor",
+    "P": "project manager / task coordinator",
+    "()": "worker rights / task-holder container",
+    "1": "project seed / story core"
+  },
+  "observer_law": "observer observing being observed while observing"
+}

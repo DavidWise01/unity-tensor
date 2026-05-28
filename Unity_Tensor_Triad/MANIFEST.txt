@@ -1,0 +1,9 @@
+UNITY TENSOR TRIAD MANIFEST
+Created: 2026-05-15T18:22:54.718907Z
+
+Unity-Tensor-Persistence-Brochure_web_artifact_1_0837484910ba.html  cbb89590ac22ec9afaee25390d4c97ccd4c6acbd483596e5cc4097cb1381a43d
+Unity_Tensor_Prior_Art_David_Wise.pdf  e78ece6f773ef3e0e1410513d9070bf8284faab99f89d43dd9bc5ddfcdc74257
+pulse-stitched.md  924b078ae6f8b6f442294c7e84f69e3abb4d5534f26e8e73d43e0b6f9884edc2
+
+Rule: 3 to make 2 to make 1
+Any two files can verify the third via embedded hash.

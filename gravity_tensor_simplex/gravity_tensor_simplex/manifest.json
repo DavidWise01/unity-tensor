@@ -1,0 +1,12 @@
+{
+  "name": "gravity_tensor_simplex",
+  "version": "1.0.0",
+  "geometry": "single triangle with A, B, C and center dot",
+  "roles": {
+    "A": "containment",
+    "B": "modulation",
+    "C": "emergence",
+    ".": "unity pulsar"
+  },
+  "equation": "\u221e \u00d7 \u221e \u00d7 \u221e + 6 - 3 = 0 = 1"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "one_seed_propagator",
+  "version": "1.0.0",
+  "signature": ". -> push -> trace -> prune -> return -> .",
+  "seed": ".",
+  "law": "one seed may propagate only by leaving a witness and returning to coherence",
+  "cycle": [
+    "seed",
+    "push",
+    "branch",
+    "witness",
+    "prune",
+    "return",
+    "repeat"
+  ]
+}
