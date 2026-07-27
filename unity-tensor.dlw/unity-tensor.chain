@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 1380
 slug  : unity-tensor
-seal  : 77c4c04dde6d01e1e037a66edb0c56d3dd73229bc1ec394f696d989cab6f4198
-prev  : 652b5797d20381f1b94113b495dea1649ef2521674c001ca1d4a45e8e47a8271
-link  : 41f029ee4eaa0042c67040dc5927434f8e8446341839c86b6a09d79c5fbf30da
-head  : 41f029ee4eaa0042c67040dc5927434f8e8446341839c86b6a09d79c5fbf30da
+seal  : c163fe4ffa290f24bd2edcfe4f0a2d302bc32fae5e6d2c237083993bc6be7456
+prev  : 8b95fa99fb54c92b75305f5c6f0cd17e68d51e3f60d1ebbf632addde04d6ae3c
+link  : 4caed7a00371cd499aa1adf4c48f5d4ad0c213a97882d8a572e284e0f725f127
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
